@@ -19,6 +19,7 @@
         <div id="loadPercent">0%</div>
     </div>
     <div id="fpsDisplay">0 FPS</div>
+    <div id="credits">Web Port by NotReallyRx</div>
     <style>
         #loadOverlay {
             position: fixed;
@@ -59,6 +60,18 @@
             text-shadow: 1px 1px 0 #000;
         }
         #fpsDisplay {
+            position: fixed;
+            left: 8px;
+            bottom: 20px;
+            z-index: 9999;
+            font-family: GameFont, monospace;
+            font-size: 16px;
+            color: #ffffff;
+            text-shadow: 1px 1px 0 #000;
+            pointer-events: none;
+            user-select: none;
+        }
+         #credits {
             position: fixed;
             left: 8px;
             bottom: 8px;
